@@ -1,0 +1,51 @@
+# product-discoveryy/bet.yaml - 現在の賭け（Bet）と検証状態の台帳
+bet_id: "bet-001"
+title: ""
+status: "exploring" # exploring | testing | persevere | pivot | kill
+stakes: "light"     # light (two-way) | full (one-way)
+
+context:
+  mode: ""          # corp-new-biz | startup | solopreneur | existing-product
+  assets: []        # 使えるアセット（既存顧客・配荷網・データ等）
+  constraints: []   # 絶対制約（期間・予算・人数等）
+
+where_to_win:
+  first_square: ""  # No.1を獲る最初の狭い1マス [仮説]
+  second_square: "" # 次にひっくり返す隣接領域（オセロ） [仮説]
+  why_incumbent_ignores: "" # 既存強者が取りに来ない構造理由 [推計/仮説]
+
+why_buy_now:
+  choice_scene: ""  # 購入・利用を決める具体的な5分間のシーン [一次事実/仮説]
+  current_alternatives:
+    - "何もしない（現状維持）"
+    - ""            # Excel / 人力 / 既存ツール等
+  evoked_set_trigger: "" # どの瞬間に想起されるか
+  switching_reason: ""   # スイッチングコストを上回り「今日」選ぶ理由
+
+math_of_winning:
+  price_monthly_jpy: 0
+  gross_margin_rate: 0.8
+  monthly_churn_rate: 0.05
+  cac_jpy: 0
+  base_rate_source: ""   # 参照した業界基準率の出典 [一次事実/推計]
+
+assumptions:
+  # 全体の20%以内（最大3件）の致命的仮定だけを置く
+  - id: "A1"
+    claim: ""
+    evidence_label: "仮説" # 一次事実 | 推計 | 仮説
+    breaks_if_false: ""    # これが偽なら企画のどこが倒れるか
+    evidence_needed: ""    # 白黒つけるのに要る材料
+    status: "untested"     # untested | verified | falsified | inconclusive
+
+experiment:
+  design: ""        # 1週間以内の最小実験（LP・モック・5人検証等）
+  kill_criteria: "" # これを下回ったら撤退・ピボットする数値/行動基準
+  deadline: ""
+
+first_iteration_brief:
+  # 検証を通過したら開発エージェントへそのまま渡す最小スコープ
+  goal: ""
+  in_scope: []
+  out_of_scope: []
+  success_metric: ""

@@ -1,0 +1,16 @@
+{
+  "name": "product-discovery",
+  "version": "0.1.0",
+  "description": "Product Discovery skill pack for POs, engineers, and solopreneurs. Routes through /product-discovery to playbooks, 5 business-winning principles, unit economics sensitivity scripts, and strategy-slop linting.",
+  "author": "coji",
+  "license": "MIT",
+  "repository": "https://github.com/coji/product-discovery",
+  "skills": [
+    "skills/product-discovery",
+    "skills/principle-where-to-win",
+    "skills/principle-why-buy-now",
+    "skills/principle-break-the-trap",
+    "skills/principle-math-of-winning",
+    "skills/principle-kill-before-build"
+  ]
+}
